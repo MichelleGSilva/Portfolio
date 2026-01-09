@@ -95,6 +95,7 @@ nav a:hover {
     width: 200px;
     height: 200px;
     border-radius: 50%;
+    border: 4px solid #441f88;
     object-fit: cover;
     flex-shrink: 0; 
 }
@@ -134,7 +135,6 @@ footer img {
     width: 2rem;
     height: 2rem;
     display: block;
-    filter: invert(100%);
     transition: filter 0.3s;
 }
 
@@ -219,4 +219,40 @@ form span{
 
 .article_mapa iframe {
     align-self: center; 
+}
+
+.sobre-texto {
+  display: flex;
+  gap: 20px;
+}
+
+.sobre-texto p {
+  flex: 1;
+  text-align: justify;
+}
+
+.curiosidades {
+  margin: px auto;        /* centraliza horizontalmente */
+  max-width: 700px;         /* acompanha a largura do texto acima */
+  padding: 10px;
+  background-color: #c7bed7;
+  border-radius: 08px;
+  text-align: center;
+
+}
+
+.curiosidades h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+
+.curiosidades ul {
+  list-style: none;       /* remove bolinhas */
+  padding: 0;
+}
+
+.curiosidades li {
+  text-align: justify;
+  margin-bottom: 10px;
 }
